@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ai.aialacrity.scifit",
+      "sha256_cert_fingerprints": [
+        "1D:07:40:67:A1:77:A9:76:25:E4:76:79:82:02:D8:06:9F:95:8D:D1:B0:86:A9:64:69:72:CA:57:E9:80:1F:24"
+      ]
+    }
+  }
+]
